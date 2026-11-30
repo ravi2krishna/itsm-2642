@@ -884,7 +884,63 @@ Class - 19
             -> This Approach Allows You To Directly Import Data 
             From "List View" Without Creating Import Sets 
 
-            
+
+Class - 20
+==========
+
+    -> Using Direct Import With Column Options 
+
+        -> Problem With Direct Import Using Column Options 
+
+            -> Field Mapping Needs To Be Done 
+
+            -> If Duplicates Are Present, We Cannot Ignore Those 
+
+    
+    -> Import Sets - Transform Map - Coalesce 
+
+        -> It's A Three Stage Process 
+
+        -> Import Sets 
+
+            -> An Import Set is an Temporary Table, Where ServiceNow Stores 
+            Data Received From External Sources(excel sheet) before
+            Transferring Into The Actual Target Table 
+
+        -> Transform Map 
+
+            -> Transform Map gives instructions for Transferring Data From
+            Staging Table To Target Table 
+
+                -> ServiceNow Fields                        -> Excel Fields 
+
+                    User ID                                     user_name
+                    First Name                                  first_name 
+                    Email                                       email 
+
+            -> NOTE: Regardless Field Names are Matching Or Not, 
+            Transform Map Helps You Sync The Fields (auto map / assist mapping)
+
+
+        -> Coalesce 
+
+            -> It's An Matching Mechanism Used To Identify Whether A 
+            Record Already Exists In The Target Table Or Not 
+
+            -> NOTE: This Concepts Helps Toy Adding Duplicate Records 
+            During Imports 
+
+                -> Match Found
+
+                    -> Updates The Existing Record 
+
+                -> Match Not Found
+
+                    -> Inserts As A New Record 
+
+
+
+
 
 
 
