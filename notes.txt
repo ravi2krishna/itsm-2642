@@ -940,6 +940,23 @@ Class - 20
 
 
 
+Class - 21
+==========
+
+    -> Incident Management 
+
+        -> Incident Management in ServiceNow is a core ITSM workflow designed to 
+        restore normal IT service operation as quickly as possible while minimizing 
+        business impact. It tracks unplanned interruptions or service degradations 
+        from intake through resolution and closure. 
+
+        -> The ServiceNow Incident form is used to log, track, and resolve 
+        unplanned interruptions or reductions in quality of an IT service.
+
+        -> All The Fields On Incident Form 
+
+            -> https://www.servicenow.com/docs/r/it-service-management/incident-management/create-an-incident.html
+
 
 
 
