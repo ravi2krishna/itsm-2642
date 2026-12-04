@@ -959,6 +959,32 @@ Class - 21
 
 
 
+Class - 22
+==========
+
+    -> NOTE: Generally When An User Creates An Incident / Ticket, 
+    They Will Be Using Service Portal (sp)
+
+        -> Post Your ServiceNow_URL/sp 
+
+            -> https://dev394703.service-now.com/sp 
+
+        
+    -> In Problem Management, We Have 
+
+        -> UI Policies 
+
+            -> UI Policy will work on the form level, with this we can 
+            control three field properties like 
+            mandatory, read only and visibility
+
+            -> UI Policy can make the field mandatory, it can hide field, 
+            it can make field visible based on certain conditions are met 
+
+
+        -> Data Policies
+
+        -> UI Actions 
 
 
 
