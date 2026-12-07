@@ -988,6 +988,29 @@ Class - 22
 
 
 
+Class - 23
+==========
+
+    -> UI Policies Implementation 
+
+        -> Create An UI Policy, Whenever Category Is Hardware,
+        Configuration Item Should Become Mandatory 
+
+        -> We Want To Control Visibility, meaning 
+        Whenever Category Is Hardware, then Only 
+        Configuration Item Should Become Visible
+
+
+
+    -> Data Policies
+
+        -> A Data Policy in ServiceNow enforces mandatory and read-only field 
+        rules on the server side to keep data consistent across all entry points.
+
+        -> It Only Controls Mandatory and Read Only, not the visibility like UI Policy 
+
+        -> Unlike UI Policies—which only run in the browser on forms, it will run 
+        on server level 
 
 
 
