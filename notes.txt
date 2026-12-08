@@ -1013,4 +1013,27 @@ Class - 23
         on server level 
 
 
+Class - 24
+==========
 
+    -> UI Actions (Development)
+
+        -> UI Actions in servicenow are interactive controls like 
+        buttons, links on the forms and lists that runs scripts(javascript)
+        or trigger some actions when clicked.
+
+        -> UI Actions help users complete tasks more faster and conveniently,
+        like assigning a record, update state, redirecting to another view etc  
+
+        -> If You Just Create An interactive Control, it will not have 
+        any functionality, unless you write script.
+
+    
+
+    -> Priority Lookup Rules / Data Lookup Rules 
+
+        -> Priority lookup rules in ServiceNow automatically 
+        calculate a record's Priority from its Impact and Urgency values
+
+
+    
