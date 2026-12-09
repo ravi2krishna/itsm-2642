@@ -1036,4 +1036,21 @@ Class - 24
         calculate a record's Priority from its Impact and Urgency values
 
 
+Class - 25
+==========
+
+    -> Assignment Lookup Rules 
+
+        -> Assignment Lookup Rules in ServiceNow are No Code Rules 
+        that automatically populate the Assignment Group / Assigned To 
+        fields, when matching field values are selected dynamically.
+
+        -> NOTE: We Use Assignment Rules For Routing Tickets specifically 
+        to a group / person
+
+    
+    -> Activity Log and Configure The Fields As Per Requirements 
+
+    -> Email Notifications 
+
     
