@@ -1049,8 +1049,32 @@ Class - 25
         to a group / person
 
     
-    -> Activity Log and Configure The Fields As Per Requirements 
+    -> Activity Log and Configure The Fields As Per Requirements  
 
-    -> Email Notifications 
 
     
+Class - 26
+==========
+
+    -> Parent Child Relationship Incidents 
+
+        -> Earlier We Had Created Tables By Extending Parent Table, 
+        where the extended Table got all the fields from parent table.
+
+        -> Similarly we can have Relationship between incidents as well,
+        so we would have parent and child incidents 
+
+        -> When we have 100's of incidents coming for same issue, 
+        we can make one of the incidents as parent and add all the 
+        similar incidents as child incidents, advantage of doing this 
+        is when we resolve the parent incident, all the 99 child incidents
+        will be Resolved as well. 
+
+    
+    -> SLA's (Service Level Agreements)
+
+        -> In ServiceNow SLA Tracks Time Based Commitments
+        for resolving incidents based on priority 
+
+        
+
