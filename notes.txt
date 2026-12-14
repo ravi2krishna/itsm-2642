@@ -1084,3 +1084,26 @@ Class - 27
     -> Email Notifications Setup 
 
         
+Class - 28
+==========
+
+    -> Incident is an issue or any disruption in the service, and for you 
+    to fix that disruption or to resolve that disruption, will be providing 
+    an incident resolution and then will give the solution there
+
+    -> Incident Management: Focuses on restoring normal service as fast as possible. 
+
+    -> Problem Management 
+
+        -> Problem Management in ServiceNow helps IT teams find and fix 
+        the root cause of recurring incidents so they don't keep coming back.
+
+            -> Problem: Cures The Disease 
+
+            -> Incident: Just Relives Symptoms, It Doesn't Cures The Disease
+
+            -> NOTE: In Problem Management, quality of analysis is the priority 
+
+        -> We Create Problem To Find Out Root Cause Issues 
+
+        
