@@ -1107,3 +1107,34 @@ Class - 28
         -> We Create Problem To Find Out Root Cause Issues 
 
         
+Class - 29
+==========
+
+    -> Workaround
+
+        -> In ServiceNow, a workaround is a temporary way to restore service or 
+        reduce the impact of an Incident or Problem while 
+        the underlying root cause is still being investigated or fixed.
+
+
+    -> Known Error 
+    
+        -> In problem management, a known error is a problem with a 
+        documented root cause and a workaround (or proposed fix) 
+        that has not yet been permanently resolved. 
+        It bridges problem investigation and incident resolution by 
+        giving support teams a faster way to handle 
+        recurring issues while a permanent fix is planned.
+
+
+    -> Process Flow 
+
+                        Incidents     
+                            |
+                    Problem Identification -> Assess -> RCA 
+                                                         |
+                                    Known Error Article  /  Change Request 
+                                            |                     |
+                                    Workaround Applied      Release Planning     
+                                            |                     |
+                                    Incident Resolution       Permanent Fix 
