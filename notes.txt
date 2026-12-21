@@ -1138,3 +1138,43 @@ Class - 29
                                     Workaround Applied      Release Planning     
                                             |                     |
                                     Incident Resolution       Permanent Fix 
+
+
+Class - 30
+==========
+
+    -> Change Management 
+
+        -> NOTE: Because Of Problem Itself, We Create Changes.
+
+        -> NOTE: Whenever there are repetitive incidents, then 
+        we create problem, now to fix that problem, we have to 
+        change something, so when we have Identified permanent
+        solution for the problem, we will create change request.
+
+        -> In IT service management (like ITIL and ServiceNow), 
+        standard changes are pre-approved low-risk routines, 
+        normal changes follow the full review and approval process, 
+        and emergency changes are fast-tracked fixes for urgent 
+        incidents or critical threats. 
+
+
+Class - 31
+==========   
+
+    -> Knowledge Management 
+
+        -> We Have Knowledge Management application that Organizes 
+        Articles Into Knowledge Bases For Self-service, Troubleshooting and 
+        Faster Ticket Resolutions. 
+
+        -> Knowledge Base 
+
+            -> It's a Container where all the related Knowledge Articles are stored
+
+        -> Categories 
+
+            -> Categories Provides Taxonomy which helps you Organize Articles 
+
+        
+
